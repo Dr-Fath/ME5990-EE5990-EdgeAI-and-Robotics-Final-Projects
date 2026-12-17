@@ -2,6 +2,14 @@
 
 This repository showcases the student final projects from **ME 5990 / EE 5990: Edge AI and Robotics**. The projects are presented here with the students' permission.
 
+**Instructor:** Dr. Alireza Fath
+
+**Department:** Department of Mechanical Engineering
+
+**College:** College of Engineering and Mathematics
+
+**University:** University of Vermont
+
 | Project | Student(s) | Description | Organization Fork | Original Repository |
 |---|---|---|---|---|
 | [Room-Scanning Robot](https://github.com/Dr-Fath/Room-Scanning-Robot) | Ben Claybrook, Cole Humphrey, and Braedon O'Farrell | A Jetson Orin Nano robot sweeps a room, counts the people in it, and answers spoken questions about what it saw, entirely on-device. | [View fork](https://github.com/Dr-Fath/Room-Scanning-Robot) | [View original](https://github.com/benclaybrook997/Room-Scanning-Robot) |
